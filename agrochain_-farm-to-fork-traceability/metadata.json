@@ -1,0 +1,7 @@
+{
+  "name": "AgroChain: Farm-to-Fork Traceability",
+  "description": "An end-to-end blockchain-backed traceability platform for agricultural supply chains, featuring immutable activity logging, quality indicator tracking, and AI-powered sustainability insights.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
